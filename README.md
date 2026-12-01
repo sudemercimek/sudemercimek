@@ -51,9 +51,7 @@ Continuously learning and building practical experience in:
 - LLM-based Applications
 - Software Engineering
 
-## 📫 Connect with Me
 
-- [LinkedIn](www.linkedin.com/in/sudemercimek)
 <!--
 **sudemercimek/sudemercimek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
