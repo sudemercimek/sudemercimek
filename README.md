@@ -53,7 +53,7 @@ Continuously learning and building practical experience in:
 
 ## 📫 Connect with Me
 
-- [LinkedIn](LINKEDIN_PROFILE_URL)
+- [LinkedIn](www.linkedin.com/in/sudemercimek)
 <!--
 **sudemercimek/sudemercimek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
